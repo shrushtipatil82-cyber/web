@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Climate Change Awareness</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f4f7f8;
+      color: #333;
+    }
+
+    header {
+      background: #2c7a7b;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #333;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff;
+      padding: 14px 20px;
+      text-decoration: none;
+      display: block;
+    }
+
+    nav a:hover {
+      background: #575757;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+
+    .main {
+      flex: 3;
+      padding: 20px;
+    }
+
+    .sidebar {
+      flex: 1;
+      padding: 20px;
+      background: #e2e8f0;
+    }
+
+    .card {
+      background: #fff;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+      }
+
+      .container {
+        flex-direction: column;
+      }
+
+      .main, .sidebar {
+        flex: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Climate Change Awareness</h1>
+    <p>Learn. Act. Protect our planet.</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Causes</a>
+    <a href="#">Solutions</a>
+    <a href="#">Get Involved</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="container">
+    <div class="main">
+      <div class="card">
+        <h2>What is Climate Change?</h2>
+        <p>
+          Climate change refers to long-term shifts in temperatures and weather patterns. 
+          Human activities, especially burning fossil fuels, are the main drivers of recent changes.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Why It Matters</h2>
+        <p>
+          Rising sea levels, extreme weather events, and biodiversity loss are just a few of the 
+          consequences. Addressing climate change is crucial for future generations.
+        </p>
+      </div>
+    </div>
+
+    <div class="sidebar">
+      <h2>Quick Facts</h2>
+      <ul>
+        <li>🌡️ Global temperatures have risen by 1.1°C since 1880.</li>
+        <li>🌊 Sea levels are rising at 3.6 mm per year.</li>
+        <li>🌱 Renewable energy can cut emissions drastically.</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Climate Awareness Initiative</p>
+  </footer>
+</body>
+</html>
